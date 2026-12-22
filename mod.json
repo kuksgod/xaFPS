@@ -1,0 +1,23 @@
+{
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
+  "version": "v1.0.0",
+  "id": "lucas2102lu.xafps",
+  "name": "xaFPS",
+  "developer": "lucas2102lu",
+  "description": "Desbloqueador de FPS seguro para mobile com limite maximo de 120 FPS.",
+  "settings": {
+    "enabled": {
+      "name": "Ativar xaFPS",
+      "type": "bool",
+      "default": true
+    },
+    "fps": {
+      "name": "Limite de FPS (Max 120)",
+      "type": "int",
+      "default": 120,
+      "min": 60,
+      "max": 120
+    }
+  }
+}
